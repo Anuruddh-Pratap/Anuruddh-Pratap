@@ -209,10 +209,26 @@ Alongside distributed system design. Study notes: [backend-system-design-and-pre
 ## GitHub Activity
 
 <div align="center">
+
+<img src="./profile-summary-card-output/graywhite/0-profile-details.svg" alt="Profile details and contribution history" width="100%" />
+
+<img src="./profile-summary-card-output/graywhite/3-stats.svg" alt="GitHub statistics" width="49%" />
+<img src="./profile-summary-card-output/graywhite/4-productive-time.svg" alt="Commits by time of day" width="49%" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Anuruddh-Pratap&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E" />
   <img src="https://streak-stats.demolab.com?user=Anuruddh-Pratap&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=24292F&fire=24292F&currStreakNum=24292F&sideNums=24292F&currStreakLabel=24292F&sideLabels=57606A&dates=6E7781" alt="GitHub contribution streak" />
 </picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anuruddh-Pratap/Anuruddh-Pratap/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Anuruddh-Pratap/Anuruddh-Pratap/output/snake-light.svg" alt="Animated snake moving across the contribution graph" />
+</picture>
+
+<sub>Statistics and the contribution animation refresh automatically every day.</sub>
+
 </div>
 
 ---
